@@ -4,4 +4,4 @@ To run the code in this repository, click on the green _Code_ button and downloa
 
 Once a file is open in Thonny, click the green _Play_ button. Now you can call any of the functions in that file in the Python console (aka 'shell') at the bottom.
 
-Back to the [main page](\).
+Back to the [main page](https://github.com/drhilbert/math_with_python).
